@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-21T15:36:56.937Z",
+  "runId": "50834379766",
+  "runUrl": "https://github.com/BasiMontes/buggybank-playwright/actions/runs/50834379766",
+  "sha": "07c06ec",
+  "evento": "schedule",
+  "suite": "todas",
+  "estado": "sin-cambios",
+  "ejecutadas": 70,
+  "verdes": 43,
+  "rojosConocidos": 26,
+  "intermitentes": [
+    {
+      "titulo": "PG-06 · dos clics simultáneos en \"Procesar\" avanzan un solo estado",
+      "bug": "BUG-16",
+      "resultado": "rojo"
+    }
+  ],
+  "nuevos": [],
+  "corregidos": [],
+  "noEjecutadas": 0,
+  "errores": 0
+}
