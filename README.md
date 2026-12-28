@@ -7,6 +7,7 @@ Esta rama la escribe el workflow **Pruebas BuggyBank** (job "Publicar informe") 
 
 | Fecha (Madrid) | Origen | Resultado | Ejecutadas | Verdes | Rojos conocidos | Cambios | Informe | Ejecución |
 |---|---|---|---|---|---|---|---|---|
+| 28 dic 2026, 17:51 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/52339817647/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/52339817647) |
 | 27 dic 2026, 14:30 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/52115065540/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/52115065540) |
 | 26 dic 2026, 14:16 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/51952401985/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/51952401985) |
 | 25 dic 2026, 14:59 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/51795275397/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/51795275397) |
@@ -21,7 +22,7 @@ Esta rama la escribe el workflow **Pruebas BuggyBank** (job "Publicar informe") 
 | 16 dic 2026, 18:23 | Diaria | ✅ Sin cambios | 70 | 43 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/49857035602/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49857035602) |
 | 16 dic 2026, 3:29 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/49700996714/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49700996714) |
 | 15 dic 2026, 2:59 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/49441930392/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49441930392) |
-| 13 dic 2026, 22:49 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | [Ver informe](https://BasiMontes.github.io/buggybank-playwright/informes/49167797445/) | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49167797445) |
+| 13 dic 2026, 22:49 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | caducado | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49167797445) |
 | 12 dic 2026, 23:22 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | caducado | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/49033227320) |
 | 12 dic 2026, 0:42 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | caducado | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/48899158171) |
 | 10 dic 2026, 23:58 | Diaria | ✅ Sin cambios | 70 | 44 | 26 | — | caducado | [Actions](https://github.com/BasiMontes/buggybank-playwright/actions/runs/48666603945) |
